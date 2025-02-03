@@ -6,7 +6,7 @@ For the CNN experiments, GEDI and Sentinel-2 are the core inputs for the model. 
 
 # Training Samples
 
-Over 2 millions training image patches are utilized for training, with independent datasets for validation and testing.
+Over 2 millions training image patches are utilized for training, with independent datasets for validation and testing. The samples are not evenly distributed due to the varying availability of input data points.
 
 ![image](https://github.com/user-attachments/assets/eb78eb7c-970f-4009-8536-c21014144d04)
 
@@ -32,7 +32,7 @@ Data augmentation used to improve generalization.
 
 # Results
 
-The comparison of performance metrics among experiments.
+The comparison of performance metrics among experiments. Geographical bias and saturation issues are observed in varying degrees among all experiments. This could be due to saturation of spectral signals in Sentinel-2, as well as bias in data samples.
 
 ![image](https://github.com/user-attachments/assets/32f14407-005e-48f0-b058-da780819685e)
 
